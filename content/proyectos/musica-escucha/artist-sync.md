@@ -11,7 +11,7 @@ lanzamientos (ver [Discos nuevos]({{% relref "scripts/musica/discos-nuevos" %}})
 proyecto [Discos Nuevos](../discos-nuevos)).
 
 Pensado para poder correr suelto o integrado dentro del proyecto **tumtumpa** (comparte
-con él el volumen `lastfm_data` y el servicio `lastfm-scrobbles` que sincroniza a diario
+con él el volumen `lastfm_data` y el servicio `scrobbles` que sincroniza a diario
 Last.fm + ListenBrainz deduplicados). El propio README documenta con detalle las
 diferencias de configuración de red según se ejecute suelto o dentro de ese
 `docker-compose` (p. ej. `QB_HOST=host.docker.internal` vs `localhost`, y
