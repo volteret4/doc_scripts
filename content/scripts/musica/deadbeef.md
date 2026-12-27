@@ -15,7 +15,7 @@ superior (biografía, letras, info de álbum...) y vuelca su resultado en la int
 ## Scripts Python de apoyo
 
 Todos ejecutables con el intérprete del venv compartido
-(`#!/home/huan/Scripts/python_venv/bin/python`), pensados para ser invocados por el
+(`#!/home/huan/.local/share/venvs/Deadbeef_DarkOne4Mod/bin/python`), pensados para ser invocados por el
 plugin `infobar` con el artista/álbum/canción actual como argumentos:
 
 | Script | Qué hace |
