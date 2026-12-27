@@ -3,14 +3,14 @@ title = 'Deadbeef'
 weight = 3
 +++
 
-Ruta: `~/Scripts/Musica/deadbeef/`
+Ruta: `~/gits/pollo/Deadbeef_DarkOne4Mod/infobar/` (repo Deadbeef_DarkOne4Mod; antes `~/Scripts/Musica/deadbeef/`)
 
-## infobar/ — plugin nativo en C
+## plugin/ — plugin nativo en C
 
 Un plugin real de **DeaDBeeF** escrito en C (`plugin.c`, `ui.c`, `runner.c` + cabeceras,
-con `Makefile` propio y el `.so` ya compilado): añade una barra de información dentro de
-la GTKUI del reproductor. `runner.c` es quien lanza los scripts Python de esta misma
-carpeta (biografía, letras, info de álbum...) y vuelca su resultado en la interfaz.
+con `Makefile` propio): añade una barra de información dentro de
+la GTKUI del reproductor. `runner.c` es quien lanza los scripts Python de la carpeta
+superior (biografía, letras, info de álbum...) y vuelca su resultado en la interfaz.
 
 ## Scripts Python de apoyo
 
